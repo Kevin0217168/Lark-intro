@@ -31,7 +31,7 @@ import {
 
 // ============ 可配置数据 ============
 
-const MAIN_SITE_URL = "https://lark.example.com";
+const MAIN_SITE_URL = "https://lark.mintlab.top?from_landing_page=true";
 
 interface BannerSlide {
   id: number;
@@ -165,7 +165,7 @@ const TECH_ITEMS: TechItem[] = [
     icon: <Zap className="w-7 h-7" />,
     title: "高性能架构",
     description: "基于现代前端框架构建，响应式渲染引擎，毫秒级数据更新，确保系统流畅运行。",
-    tags: ["React 18", "TypeScript", "Vite 5", "SWC"],
+    tags: ["React 18", "Vue 3", "TypeScript", "Vite 5"],
   },
   {
     icon: <Cpu className="w-7 h-7" />,
@@ -540,7 +540,7 @@ function CTASection() {
                 <Button
                   size="lg"
                   variant="outline"
-                  className="border-white/40 text-white hover:bg-white/10 px-8 h-12 text-base rounded-full"
+                  className="bg-white text-[#8B9A46] hover:bg-white/90 px-8 h-12 text-base font-semibold rounded-full shadow-lg"
                 >
                   预约演示
                 </Button>
@@ -572,7 +572,9 @@ function Footer() {
             </p>
             <div className="flex items-center gap-3">
               <a
-                href="#"
+                href="https://github.com/Kevin0217168/Lark-intro"
+                target="_blank"
+                rel="noopener noreferrer"
                 className="w-9 h-9 rounded-lg bg-white/10 flex items-center justify-center hover:bg-white/20 transition-colors"
                 aria-label="代码仓库"
               >
@@ -655,7 +657,7 @@ function Footer() {
               rel="noopener noreferrer"
               className="hover:text-gray-400 transition-colors"
             >
-              京ICP备XXXXXXXX号-1
+              豫ICP备2026008104号
             </a>
             {" | "}
             <a
@@ -664,7 +666,16 @@ function Footer() {
               rel="noopener noreferrer"
               className="hover:text-gray-400 transition-colors"
             >
-              京公网安备 XXXXXXXXXXX号
+              豫公网安备41010502007493号
+            </a>
+            {" | "}
+            <a
+              href="https://icp.gov.moe/?keyword=20261324/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="hover:text-gray-400 transition-colors"
+            >
+              萌ICP备20261324号
             </a>
           </p>
         </div>
